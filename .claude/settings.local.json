@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(poetry install:*)",
+      "Bash(pip install:*)",
+      "Bash(python3 -m pip install poetry -q)",
+      "Bash(python3 -m poetry install)",
+      "Read(//home/kanta/.local/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Read(//home/kanta/.venv/**)",
+      "Read(//opt/**)",
+      "Read(//usr/**)",
+      "Read(//home/**)",
+      "Read(//root/**)",
+      "Read(//snap/bin/**)",
+      "Bash(pyenv versions:*)",
+      "Bash(python3.12 -m pip --version)",
+      "Bash(python3.11 -m pip --version)",
+      "Bash(apt list:*)",
+      "Bash(sudo apt-get:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -m ensurepip --user)",
+      "Bash(python3 -m pip install --user poetry)",
+      "Bash(python3 -c \"import fastapi; print\\(''fastapi'', fastapi.__version__\\)\")",
+      "Bash(python3 -c \"import pytest; print\\(''pytest'', pytest.__version__\\)\")",
+      "Bash(python3 -c \"import sqlalchemy; print\\(''sqlalchemy'', sqlalchemy.__version__\\)\")",
+      "Bash(python3 -m venv .venv)",
+      "Bash(.venv/bin/pip install:*)",
+      "Bash(.venv/bin/python -m pytest tests/test_normalizer.py tests/test_sync_service.py -v)",
+      "Bash(.venv/bin/python -m pytest tests/test_api.py -v)",
+      "Bash(.venv/bin/python -c \"import httpx; print\\(httpx.__version__\\)\")",
+      "Bash(.venv/bin/python -m pytest -v)"
+    ]
+  }
+}
